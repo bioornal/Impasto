@@ -66,6 +66,8 @@ export function Footer({ business }: { business: BusinessConfig }) {
           <span>
             <a href="/terminos">Términos</a> · <a href="/privacidad">Privacidad</a> · <a href="/reembolso">Reembolsos</a> · <a href="/admin-login" aria-label="Acceso administrativo" style={{ opacity: .55 }}>Acceso</a>
           </span>
+        </div>
+        <p className="footer-credito-fila">
           <a
             className="footer-credito"
             href="https://selva-digital.vercel.app/"
@@ -74,7 +76,7 @@ export function Footer({ business }: { business: BusinessConfig }) {
           >
             Sitio creado por Selva Digital Diseños
           </a>
-        </div>
+        </p>
       </div>
     </footer>
   );
