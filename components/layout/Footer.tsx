@@ -70,7 +70,7 @@ export function Footer({ business }: { business: BusinessConfig }) {
         <p className="footer-credito-fila">
           <a
             className="footer-credito"
-            href="https://selva-digital.vercel.app/"
+            href="https://www.selvadigitalweb.com/"
             target="_blank"
             rel="noopener noreferrer"
           >
