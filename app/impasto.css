@@ -1139,6 +1139,9 @@ h1,h2,h3,h4,h5{ font-family:var(--font-display); font-weight:600; letter-spacing
   font-family:var(--font-mono); font-size:10px; letter-spacing:.18em;
   text-transform:uppercase; color:rgba(246,241,231,.4);
 }
+/* Crédito de diseño: enlace de texto en el dorado de la marca (--gold sobre --ink-deep, >10:1). Sin fondo ni borde. */
+.footer-bottom .footer-credito{ color:var(--gold); font-weight:600; text-decoration:none; text-underline-offset:4px; text-decoration-thickness:1px; }
+.footer-bottom .footer-credito:hover, .footer-bottom .footer-credito:focus-visible{ text-decoration:underline; }
 @media (max-width:900px){ .footer-grid{ grid-template-columns:1fr 1fr; } }
 @media (max-width:560px){ .footer-grid{ grid-template-columns:1fr; gap:28px; } }
 
